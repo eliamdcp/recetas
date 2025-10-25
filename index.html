@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Recetas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .galeria a {
+      text-decoration: none;
+    }
+
+    .galeria img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+
+    .descripcion {
+      margin-top: 10px;
+      color: #555;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍣 Galería de Recetas Japonesas 🍱</h1>
+
+  <div class="galeria">
+    <a href="receta1.jpg" download>
+      <img src="receta1.jpg" alt="Receta 1">
+      <div class="descripcion">Descargar Receta 1</div>
+    </a>
+
+    <a href="receta2.jpg" download>
+      <img src="receta2.jpg" alt="Receta 2">
+      <div class="descripcion">Descargar Receta 2</div>
+    </a>
+
+    <a href="receta3.jpg" download>
+      <img src="receta3.jpg" alt="Receta 3">
+      <div class="descripcion">Descargar Receta 3</div>
+    </a>
+
+    <a href="receta4.jpg" download>
+      <img src="receta4.jpg" alt="Receta 4">
+      <div class="descripcion">Descargar Receta 4</div>
+    </a>
+  </div>
+
+</body>
+</html>
